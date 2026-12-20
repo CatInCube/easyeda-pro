@@ -1,0 +1,13 @@
+{
+  "name": "easyeda-pro",
+  "owner": {
+    "name": "CatInCube"
+  },
+  "plugins": [
+    {
+      "name": "easyeda-pro",
+      "source": "..",
+      "description": "Read, analyze, and visually inspect EasyEDA Pro and JLCEDA Pro project files."
+    }
+  ]
+}
