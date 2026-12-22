@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "easyeda-pro",
-      "source": "..",
+      "source": "./",
       "description": "Read, analyze, and visually inspect EasyEDA Pro and JLCEDA Pro project files."
     }
   ]
